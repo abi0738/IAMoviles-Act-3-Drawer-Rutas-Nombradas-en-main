@@ -53,13 +53,14 @@ Extras:
 - Espaciado uniforme
 - Diseño responsive tipo móvil (iPhone/Android)
 
-This project is a starting point for a Flutter application.
+<img width="494" height="719" alt="image" src="https://github.com/user-attachments/assets/47a414fa-084f-4e86-82d0-afed1ec4c27e" />
+<img width="423" height="714" alt="image" src="https://github.com/user-attachments/assets/3b56b1af-6a42-4cfe-b43b-952f53dc469c" />
+<img width="415" height="708" alt="image" src="https://github.com/user-attachments/assets/c1b5ad0b-4bc0-481d-bb2b-25f52b1d3a39" />
+<img width="456" height="709" alt="image" src="https://github.com/user-attachments/assets/c0c59072-6a16-4cd0-811a-df3f92846710" />
+<img width="450" height="707" alt="image" src="https://github.com/user-attachments/assets/3073c2d8-e1c3-4a07-80b7-993d6fc5be31" />
+<img width="436" height="719" alt="image" src="https://github.com/user-attachments/assets/e22cccb9-634c-4938-8ef2-3972545fe3b0" />
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+
